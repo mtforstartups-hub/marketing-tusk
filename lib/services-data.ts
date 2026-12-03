@@ -30,6 +30,7 @@ export interface SubService {
   description: string;
   icon: React.ComponentType<{ className?: string }>;
   features: string[];
+  ctaLabel: string;
 }
 
 export interface ServiceCore {
@@ -55,81 +56,94 @@ export const serviceCores: ServiceCore[] = [
     title: "Design & Branding",
     titlePrefix: "Design &",
     titleHighlight: "Branding",
-    tagline: "Build brands and communication that are credible, consistent and commercially strong.",
+    tagline:
+      "Build brands and communication that are credible, consistent and commercially strong.",
     description:
-      "Crafting investor-ready pitch decks, distinctive visual identities, and corporate collateral that establish immediate category authority and market trust.",
+      "We help businesses establish distinctive identities, communicate their value clearly and create design systems that support every stage of their growth journey.",
     icon: Wallpaper,
     services: [
       {
         title: "Brand Strategy & Identity",
         description:
-          "Positioning, visual identity, logo systems, guidelines and rebranding.",
+          "Build a distinctive brand with clear positioning, a recognisable visual identity and a consistent communication system.",
         icon: Compass,
+        ctaLabel: "Discuss Brand Strategy",
         features: [
-          "Brand positioning & architecture",
-          "Visual identity & logo systems",
-          "Comprehensive brand guidelines",
-          "Rebranding & market repositioning",
+          "Brand positioning and strategy",
+          "Logo and visual identity systems",
+          "Brand guidelines",
+          "Rebranding",
+          "Brand architecture",
         ],
       },
       {
         title: "Creative & Graphic Design",
         description:
-          "Creative direction, campaign assets, social creatives and marketing communication.",
+          "Create compelling visual communication that strengthens brand recognition and supports marketing and business objectives.",
         icon: Palette,
+        ctaLabel: "Discuss Creative Design",
         features: [
-          "Creative direction & art leadership",
-          "Multi-channel campaign assets",
-          "High-converting social creatives",
-          "Marketing collateral & digital banners",
+          "Creative direction",
+          "Campaign assets",
+          "Social media creatives",
+          "Marketing communication design",
+          "Digital and print graphics",
         ],
       },
       {
         title: "Pitch Decks & Presentations",
         description:
-          "Persuasive presentations supported by strong storytelling and design.",
+          "Turn complex business ideas into persuasive presentations supported by strategic storytelling and professional design.",
         icon: PresentationChart,
+        ctaLabel: "Discuss Pitch Decks",
         features: [
-          "Investor pitch decks & storytelling",
-          "Sales & partnership decks",
-          "Visual design & narrative flow",
-          "Financial data visualization",
+          "Investor pitch decks",
+          "Corporate presentations",
+          "Sales presentations",
+          "Fundraising decks",
+          "Presentation design systems",
         ],
       },
       {
         title: "Corporate Collateral",
         description:
-          "Corporate profiles, brochures, catalogues and business communication materials.",
+          "Develop professional business communication materials that build credibility and communicate value effectively.",
         icon: BookOpen,
+        ctaLabel: "Discuss Corporate Collateral",
         features: [
-          "Corporate company profiles",
-          "Product brochures & catalogues",
-          "One-pagers & executive factsheets",
-          "Conference & event collateral",
+          "Company profiles",
+          "Corporate brochures",
+          "Product catalogues",
+          "Sales collateral",
+          "Business communication materials",
         ],
       },
       {
         title: "Reports & Information Design",
         description:
-          "Reports, publications, infographics and data visualisation.",
+          "Transform complex information, research and business data into accessible, visually compelling communication.",
         icon: BarChart3,
+        ctaLabel: "Discuss Information Design",
         features: [
-          "Annual & financial reports",
-          "Research whitepapers & publications",
-          "Custom infographics & diagrams",
-          "Clean visual data representation",
+          "Corporate and business reports",
+          "Publications",
+          "Infographics",
+          "Data visualisation",
+          "Information design",
         ],
       },
       {
         title: "Video & Multimedia",
         description:
-          "Brand videos, campaign content, multimedia and visual storytelling.",
+          "Bring brand stories, business propositions and marketing campaigns to life through engaging visual content.",
         icon: Video,
+        ctaLabel: "Discuss Video & Multimedia",
         features: [
-          "High-impact brand & explainer videos",
-          "Dynamic motion graphics",
-          "Product walkthroughs & demos",
-          "Campaign video ads & reels",
+          "Brand videos",
+          "Campaign videos",
+          "Motion graphics",
+          "Multimedia assets",
+          "Visual storytelling",
         ],
       },
     ],
@@ -142,117 +156,136 @@ export const serviceCores: ServiceCore[] = [
     title: "Marketing & Visibility",
     titlePrefix: "Marketing &",
     titleHighlight: "Visibility",
-    tagline: "Build awareness, authority, reach and demand across the channels that matter.",
+    tagline:
+      "Build awareness, authority, reach and demand across the channels that matter.",
     description:
-      "Data-backed acquisition campaigns, founder personal branding, and high-impact PR outreach that turn obscurity into market presence and sustained pipeline.",
+      "We combine strategic marketing, creative communication and data-informed execution to help businesses improve discoverability, engage the right audiences and generate qualified opportunities.",
     icon: Megaphone,
     services: [
       {
         title: "Marketing & Growth Strategy",
         description:
-          "Marketing strategy, GTM planning, campaign strategy and growth roadmaps.",
+          "Develop a focused roadmap connecting business objectives with market opportunities, positioning, acquisition channels and execution priorities.",
         icon: TrendingUp,
+        ctaLabel: "Discuss Growth Strategy",
         features: [
-          "Go-to-market (GTM) roadmap",
-          "Multi-channel acquisition strategy",
-          "Audience research & segmentation",
-          "Milestone-based growth planning",
+          "Marketing strategy",
+          "Go-to-market planning",
+          "Growth roadmaps",
+          "Campaign strategy",
+          "Channel planning",
         ],
       },
       {
         title: "Social Media & Content",
         description:
-          "Social media management, content strategy, creation and audience engagement.",
+          "Build a consistent, credible and engaging brand presence through strategic content and social media management.",
         icon: Share2,
+        ctaLabel: "Explore Social & Content",
         features: [
-          "Organic content strategy & calendars",
-          "High-engagement post design & copy",
-          "Multi-platform channel management",
-          "Community engagement & growth",
+          "Social media strategy",
+          "Content planning and creation",
+          "Profile management",
+          "Editorial calendars",
+          "Audience engagement",
         ],
       },
       {
         title: "Personal Branding",
         description:
-          "Founder, leadership and professional positioning.",
+          "Establish founders, executives and business leaders as credible voices within their industries.",
         icon: UserCheck,
+        ctaLabel: "Discuss Personal Branding",
         features: [
-          "Founder & executive positioning",
-          "LinkedIn thought leadership strategy",
-          "Ghostwriting & storytelling",
-          "Network & authority building",
+          "Founder positioning",
+          "Leadership communication",
+          "LinkedIn personal branding",
+          "Thought leadership content",
+          "Professional profile optimisation",
         ],
       },
       {
         title: "Lead Generation & Outreach",
         description:
-          "Targeted prospecting, B2B campaigns, LinkedIn outreach and email outreach.",
+          "Reach relevant decision-makers and build targeted prospecting systems that create meaningful business opportunities.",
         icon: Target,
+        ctaLabel: "Explore Lead Generation",
         features: [
-          "Account-based prospecting (ABM)",
-          "Multi-touch LinkedIn outreach",
-          "Cold email campaign workflows",
-          "Targeted prospect research",
+          "B2B prospecting",
+          "Lead database development",
+          "LinkedIn outreach",
+          "Email outreach",
+          "Lead generation campaigns",
         ],
       },
       {
         title: "Performance Marketing",
         description:
-          "Google, Meta, LinkedIn and other paid acquisition campaigns.",
+          "Develop and optimise paid acquisition campaigns focused on reaching relevant audiences and improving marketing efficiency.",
         icon: Zap,
+        ctaLabel: "Discuss Performance Marketing",
         features: [
-          "Google Search & Performance Max ads",
-          "Meta Ads (Instagram & Facebook)",
-          "LinkedIn B2B ad campaigns",
-          "Funnel & ROAS optimization",
+          "Google Ads",
+          "Meta Ads",
+          "LinkedIn Ads",
+          "Paid acquisition campaigns",
+          "Campaign measurement and optimisation",
         ],
       },
       {
         title: "Search & AI Visibility",
         description:
-          "SEO, AEO, GEO and AI discoverability.",
+          "Help businesses become discoverable across traditional search engines, answer engines and emerging AI-powered discovery platforms.",
         icon: Search,
+        ctaLabel: "Explore Search & AI Visibility",
         features: [
-          "Technical & on-page SEO",
-          "Generative Engine Optimization (GEO)",
-          "Answer Engine Optimization (AEO)",
-          "High-authority backlink strategy",
+          "Search Engine Optimisation (SEO)",
+          "Answer Engine Optimisation (AEO)",
+          "Generative Engine Optimisation (GEO)",
+          "AI discoverability",
+          "Content and search visibility strategy",
         ],
       },
       {
         title: "Email & WhatsApp Marketing",
         description:
-          "Campaigns, nurturing, follow-ups and conversion communication.",
+          "Build direct communication campaigns that nurture prospects, engage existing customers and support conversion.",
         icon: Mail,
+        ctaLabel: "Discuss Email & WhatsApp",
         features: [
-          "Automated email drip sequences",
-          "WhatsApp broadcast campaigns",
-          "Lead nurturing & retention funnels",
-          "Conversion-focused copywriting",
+          "Email campaigns",
+          "WhatsApp campaigns",
+          "Lead nurturing",
+          "Automated follow-ups",
+          "Conversion communication",
         ],
       },
       {
         title: "PR & Media",
         description:
-          "Press communication, media outreach, reputation and authority building.",
+          "Strengthen business credibility, public visibility and brand authority through strategic media communication.",
         icon: Newspaper,
+        ctaLabel: "Discuss PR & Media",
         features: [
-          "Press release writing & distribution",
-          "Tier-1 media outreach & pitching",
-          "Editorial & publication placements",
-          "Brand credibility & reputation management",
+          "Press communication",
+          "Media outreach",
+          "Reputation management",
+          "Authority building",
+          "Public relations strategy",
         ],
       },
       {
         title: "Events & Offline Visibility",
         description:
-          "Event marketing, OOH, DOOH and campaign activations.",
+          "Extend brand presence beyond digital channels through physical experiences, events and offline marketing opportunities.",
         icon: MapPin,
+        ctaLabel: "Discuss Events & OOH",
         features: [
-          "Event promotion & landing pages",
-          "Exhibition & conference booth branding",
-          "Billboard advertising (OOH)",
-          "Digital display screens (DOOH)",
+          "Event marketing",
+          "Outdoor advertising (OOH)",
+          "Digital outdoor advertising (DOOH)",
+          "Brand activations",
+          "Offline campaigns",
         ],
       },
     ],
@@ -265,81 +298,95 @@ export const serviceCores: ServiceCore[] = [
     title: "Tech & Enablement",
     titlePrefix: "Tech &",
     titleHighlight: "Enablement",
-    tagline: "Build the digital infrastructure, systems and automation required to operate efficiently and scale.",
+    tagline:
+      "Build the digital infrastructure, systems and automation required to operate efficiently and scale.",
     description:
-      "Modern conversion-focused web engineering, marketing automation funnels, and data intelligence architecture engineered for sustainable velocity.",
+      "We help businesses create stronger digital experiences and operational systems that connect marketing, sales, technology and customer journeys.",
     icon: Cpu,
     services: [
       {
         title: "Website Design & Development",
         description:
-          "Modern, responsive and conversion-focused business websites.",
+          "Build modern, responsive and conversion-focused websites that communicate your brand and support measurable business objectives.",
         icon: Globe,
+        ctaLabel: "Discuss Website Development",
         features: [
-          "Modern Next.js & React architecture",
-          "Responsive mobile-first layouts",
-          "Speed & Core Web Vitals optimization",
-          "Conversion-optimized landing pages",
+          "Corporate websites",
+          "Business websites",
+          "Landing pages",
+          "Website redesign",
+          "Responsive web development",
+          "Conversion-focused experiences",
         ],
       },
       {
         title: "UI/UX Design",
         description:
-          "User journey mapping, wireframing, interactive prototyping and design systems.",
+          "Create intuitive, accessible and visually consistent digital experiences that improve usability and customer engagement.",
         icon: Layout,
+        ctaLabel: "Discuss UI/UX Design",
         features: [
-          "Intuitive UI/UX wireframes & flows",
-          "Interactive Figma prototypes",
-          "Comprehensive design systems",
-          "User journey & conversion mapping",
+          "User interface design",
+          "User experience design",
+          "Customer journey mapping",
+          "Wireframing and prototyping",
+          "Digital design systems",
         ],
       },
       {
         title: "Sales & Workflow Automation",
         description:
-          "Lead routing, follow-ups, sales processes and operational workflows.",
+          "Streamline business processes and reduce repetitive manual work through connected sales and operational workflows.",
         icon: Workflow,
+        ctaLabel: "Explore Workflow Automation",
         features: [
-          "Automated CRM pipeline setup",
-          "Intelligent lead routing & notifications",
-          "Multi-tool integrations (Zapier/Make)",
-          "Sales follow-up automations",
+          "Lead routing",
+          "Sales workflows",
+          "CRM workflow automation",
+          "Follow-up systems",
+          "Operational process automation",
         ],
       },
       {
         title: "Data & Lead Intelligence",
         description:
-          "Database development, enrichment, prospect research and business intelligence.",
+          "Build structured business intelligence and prospect data systems that support smarter marketing and sales decisions.",
         icon: Database,
+        ctaLabel: "Discuss Lead Intelligence",
         features: [
-          "Custom B2B database building",
-          "Contact & company enrichment",
-          "Decision-maker verification",
-          "TAM & market intelligence mapping",
+          "Database development",
+          "Data enrichment",
+          "Prospect research",
+          "Lead intelligence",
+          "Business intelligence",
         ],
       },
       {
         title: "Marketing Automation",
         description:
-          "Automated email, WhatsApp, nurturing and campaign workflows.",
+          "Create connected marketing workflows that improve campaign efficiency and enable consistent customer communication.",
         icon: Cpu,
+        ctaLabel: "Talk to Us About Marketing Automation",
         features: [
-          "Trigger-based workflow creation",
-          "Multi-channel campaign sync",
-          "Behavioral lead scoring systems",
-          "Analytics & event tracking setup",
+          "Email automation",
+          "WhatsApp automation",
+          "Lead nurturing workflows",
+          "Campaign automation",
+          "Customer communication journeys",
         ],
       },
       {
         title: "Digital Accessibility",
         description:
-          "Accessibility audits, implementation & accessible digital experiences.",
+          "Improve the accessibility and usability of digital experiences for people with diverse needs and abilities.",
         icon: Eye,
+        ctaLabel: "Discuss Digital Accessibility",
         features: [
-          "WCAG 2.1 compliance audits",
-          "Core Web Vitals speed optimization",
-          "Assistive technology compatibility",
-          "Accessible digital experience design",
+          "Digital accessibility audits",
+          "Accessibility improvements",
+          "Accessible interface design",
+          "Website accessibility implementation",
+          "Inclusive digital experiences",
         ],
       },
     ],
@@ -353,4 +400,12 @@ export function getCoreBySlug(slug: string): ServiceCore | undefined {
       core.slug.toLowerCase() === normalized ||
       core.aliases.some((alias) => alias.toLowerCase() === normalized)
   );
+}
+
+export function toServiceAnchor(title: string): string {
+  return title
+    .toLowerCase()
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
 }
