@@ -42,7 +42,7 @@ function buildServicesJsonLd() {
       coreSlug: core.slug,
       coreTitle: core.title,
       service,
-    }))
+    })),
   );
 
   return {
@@ -51,7 +51,8 @@ function buildServicesJsonLd() {
       {
         "@type": "Service",
         name: "Marketing, Branding & Technology Services",
-        serviceType: "Integrated Business Growth, Branding, Marketing & Technology",
+        serviceType:
+          "Integrated Business Growth, Branding, Marketing & Technology",
         provider: {
           "@type": "Organization",
           name: "Marketing Tusk",
@@ -73,7 +74,7 @@ function buildServicesJsonLd() {
             name: service.title,
             description: service.description,
             url: `${SITE_URL}/services/${coreSlug}#${toServiceAnchor(
-              service.title
+              service.title,
             )}`,
           },
         })),
