@@ -1,17 +1,20 @@
 import type React from "react";
 import type { Metadata } from "next";
 
+const pageTitle =
+  "Integrated Marketing, Branding & Technology Services | Marketing Tusk";
+const pageDescription =
+  "Discover Marketing Tusk's integrated design, branding, marketing, lead generation, website development and automation solutions for ambitious businesses.";
+
 export const metadata: Metadata = {
-  title: "Growth Services & Solutions",
-  description:
-    "Explore our full suite of ecosystem growth services: pitch deck design, web development, social media marketing, branding, investor outreach, and ecosystem enablement.",
+  title: "Integrated Marketing, Branding & Technology Services",
+  description: pageDescription,
   alternates: {
     canonical: "/services",
   },
   openGraph: {
-    title: "Growth Services & Solutions | Marketing Tusk",
-    description:
-      "Explore our full suite of ecosystem growth services: pitch deck design, web development, social media marketing, branding, investor outreach, and ecosystem enablement.",
+    title: pageTitle,
+    description: pageDescription,
     url: "https://www.marketingtusk.com/services",
     siteName: "Marketing Tusk",
     locale: "en_IN",
@@ -21,15 +24,14 @@ export const metadata: Metadata = {
         url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Marketing Tusk Services",
+        alt: pageTitle,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Growth Services & Solutions | Marketing Tusk",
-    description:
-      "Explore our full suite of ecosystem growth services: pitch deck design, web development, social media marketing, branding, investor outreach, and ecosystem enablement.",
+    title: pageTitle,
+    description: pageDescription,
     site: "@marketingtusk",
     creator: "@marketingtusk",
     images: ["/images/og-image.jpg"],
