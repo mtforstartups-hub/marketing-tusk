@@ -25,10 +25,24 @@ const initialState: ContactFormState = {
 
 export default function ContactForm() {
   const [selectedRole, setSelectedRole] = useState<string>("");
+  const [messagePrefill, setMessagePrefill] = useState<string>("");
   const [state, formAction, pending] = useActionState(
     submitContactForm,
     initialState,
   );
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const service = params.get("service");
+    const category = params.get("category");
+    if (service) {
+      const label = category ? `${service} (${category})` : service;
+      setMessagePrefill(
+        `Hi Marketing Tusk team, I'd like to discuss ${label} for our business.`
+      );
+    }
+  }, []);
 
   useEffect(() => {
     if (state.success) {
@@ -327,6 +341,8 @@ export default function ContactForm() {
           id="message"
           name="message"
           rows={4}
+          value={messagePrefill}
+          onChange={(e) => setMessagePrefill(e.target.value)}
           placeholder="Tell us about your goals and how we can help..."
         />
         {state.errors?.message && (
